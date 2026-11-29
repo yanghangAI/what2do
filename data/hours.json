@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T12:17:31-05:00",
+  "last_updated": "2026-11-29T12:22:39-05:00",
   "timezone": "America/New_York",
   "facilities": [
     {
@@ -49,7 +49,7 @@
         "Saturday & Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-11-28T12:17:31-05:00"
+      "last_scraped": "2026-11-29T12:22:39-05:00"
     },
     {
       "id": "curry-hicks-pool",
@@ -131,7 +131,7 @@
         "Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-11-28T12:17:31-05:00"
+      "last_scraped": "2026-11-29T12:22:39-05:00"
     },
     {
       "id": "rockwell-climbing",
@@ -188,7 +188,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-11-28T12:17:31-05:00"
+      "last_scraped": "2026-11-29T12:22:39-05:00"
     },
     {
       "id": "recreation-center",
@@ -245,7 +245,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-11-28T12:17:31-05:00"
+      "last_scraped": "2026-11-29T12:22:39-05:00"
     },
     {
       "id": "mullins-tennis",
@@ -269,7 +269,7 @@
         "CLOSED until further notice."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-11-28T12:17:31-05:00"
+      "last_scraped": "2026-11-29T12:22:39-05:00"
     },
     {
       "id": "mullins-ice",
@@ -293,17 +293,42 @@
         "Schedule changes weekly \u2014 see source link for the latest week."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-11-28T12:17:31-05:00",
+      "last_scraped": "2026-11-29T12:22:39-05:00",
       "events": [
-        {
-          "date": "2026-11-28",
-          "open": "16:00",
-          "close": "19:50"
-        },
         {
           "date": "2026-11-29",
           "open": "14:30",
           "close": "16:20"
+        },
+        {
+          "date": "2026-12-01",
+          "open": "11:10",
+          "close": "12:30"
+        },
+        {
+          "date": "2026-12-03",
+          "open": "11:30",
+          "close": "12:50"
+        },
+        {
+          "date": "2026-12-04",
+          "open": "11:30",
+          "close": "13:20"
+        },
+        {
+          "date": "2026-12-04",
+          "open": "15:00",
+          "close": "16:50"
+        },
+        {
+          "date": "2026-12-05",
+          "open": "11:30",
+          "close": "13:20"
+        },
+        {
+          "date": "2026-12-05",
+          "open": "16:00",
+          "close": "17:50"
         }
       ]
     },
@@ -327,7 +352,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-11-28T12:17:31-05:00",
+      "last_scraped": "2026-11-29T12:22:39-05:00",
       "water_quality": {
         "status": "unknown",
         "headline": "Swimming is not recommended at Puffer's Pond due to high levels of E.",
@@ -575,44 +600,6 @@
   ],
   "schedule": [
     {
-      "date": "2026-11-28",
-      "weekday": "Sat",
-      "events": [
-        {
-          "time": "12:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "13:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "14:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "15:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "16:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "17:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "18:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "19:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        }
-      ]
-    },
-    {
       "date": "2026-11-29",
       "weekday": "Sun",
       "events": [
@@ -846,11 +833,11 @@
         },
         {
           "time": "08:00",
-          "name": "ABC 60 (Abs/Booty/Cardio)"
+          "name": "Pilates 60"
         },
         {
           "time": "08:00",
-          "name": "Pilates 60"
+          "name": "ABC 60 (Abs/Booty/Cardio)"
         },
         {
           "time": "08:15",
@@ -922,11 +909,11 @@
         },
         {
           "time": "17:45",
-          "name": "Line Dancing 60"
+          "name": "Sculpt 60"
         },
         {
           "time": "17:45",
-          "name": "Sculpt 60"
+          "name": "Line Dancing 60"
         },
         {
           "time": "17:45",
@@ -1183,6 +1170,148 @@
         {
           "time": "12:00",
           "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "13:00",
+          "name": "Wrestling Club"
+        },
+        {
+          "time": "13:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "14:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "15:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "15:30",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "16:00",
+          "name": "Slow Flow Yoga 60"
+        },
+        {
+          "time": "16:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "16:15",
+          "name": "Rec Cycle 45"
+        },
+        {
+          "time": "16:30",
+          "name": "ABC 60 (Abs/Booty/Cardio)"
+        },
+        {
+          "time": "16:45",
+          "name": "Sculpt 60"
+        },
+        {
+          "time": "17:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "17:15",
+          "name": "Rhythm Ride 60"
+        },
+        {
+          "time": "17:15",
+          "name": "Barre 45"
+        },
+        {
+          "time": "17:45",
+          "name": "Zumba 60"
+        },
+        {
+          "time": "18:00",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "18:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "18:15",
+          "name": "Step 45"
+        },
+        {
+          "time": "18:30",
+          "name": "Rhythm Ride 45"
+        },
+        {
+          "time": "19:00",
+          "name": "Legs & Core 45"
+        },
+        {
+          "time": "19:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "19:15",
+          "name": "RSO Pulse Dance Company"
+        },
+        {
+          "time": "19:15",
+          "name": "Arms & Core 45"
+        },
+        {
+          "time": "20:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "20:30",
+          "name": "Ballroom Dance"
+        },
+        {
+          "time": "21:00",
+          "name": "RSO UMass Dance Company"
+        },
+        {
+          "time": "21:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "Fri",
+      "events": [
+        {
+          "time": "06:00",
+          "name": "Faculty/Staff Pickleball"
+        },
+        {
+          "time": "07:30",
+          "name": "Athletics: XC/Track Practice"
+        },
+        {
+          "time": "08:00",
+          "name": "Vinyasa Yoga 60"
+        },
+        {
+          "time": "08:15",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "09:30",
+          "name": "Sculpt 60"
+        },
+        {
+          "time": "09:30",
+          "name": "Rec Cycle 45"
+        },
+        {
+          "time": "10:00",
+          "name": "Slow Flow Yoga 60"
+        },
+        {
+          "time": "12:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
         }
       ]
     }
@@ -1410,58 +1539,8 @@
       "divergence": false
     },
     "mullins-ice": {
-      "input_sha": "9e661ae70d9722700890315fb51ec773e1488545489e7dc0dfdeb6a25f997f42",
+      "input_sha": "4b9a92a64b23a5813decfd87207ef856669db7b343c20f17a968775a51f16046",
       "gemini": [
-        {
-          "date": "2026-11-25",
-          "open": "15:00",
-          "close": "15:50"
-        },
-        {
-          "date": "2026-11-25",
-          "open": "16:00",
-          "close": "16:50"
-        },
-        {
-          "date": "2026-11-27",
-          "open": "15:00",
-          "close": "15:50"
-        },
-        {
-          "date": "2026-11-27",
-          "open": "16:00",
-          "close": "16:50"
-        },
-        {
-          "date": "2026-11-27",
-          "open": "18:00",
-          "close": "18:50"
-        },
-        {
-          "date": "2026-11-27",
-          "open": "19:00",
-          "close": "19:50"
-        },
-        {
-          "date": "2026-11-28",
-          "open": "16:00",
-          "close": "16:50"
-        },
-        {
-          "date": "2026-11-28",
-          "open": "17:00",
-          "close": "17:50"
-        },
-        {
-          "date": "2026-11-28",
-          "open": "18:00",
-          "close": "18:50"
-        },
-        {
-          "date": "2026-11-28",
-          "open": "19:00",
-          "close": "19:50"
-        },
         {
           "date": "2026-11-29",
           "open": "14:30",
@@ -1638,11 +1717,6 @@
           "close": "16:50"
         },
         {
-          "date": "2026-12-18",
-          "open": "20:00",
-          "close": "21:30"
-        },
-        {
           "date": "2026-12-19",
           "open": "16:00",
           "close": "16:50"
@@ -1651,16 +1725,6 @@
           "date": "2026-12-19",
           "open": "17:00",
           "close": "17:50"
-        },
-        {
-          "date": "2026-12-19",
-          "open": "19:00",
-          "close": "19:50"
-        },
-        {
-          "date": "2026-12-19",
-          "open": "20:00",
-          "close": "20:50"
         },
         {
           "date": "2026-12-20",
@@ -1754,16 +1818,11 @@
         },
         {
           "date": "2026-12-28",
-          "open": "12:30",
+          "open": "12:00",
           "close": "13:20"
         },
         {
           "date": "2026-12-28",
-          "open": "13:30",
-          "close": "14:20"
-        },
-        {
-          "date": "2026-12-28",
           "open": "16:00",
           "close": "16:50"
         },
@@ -1774,17 +1833,17 @@
         },
         {
           "date": "2026-12-29",
-          "open": "16:00",
-          "close": "16:50"
+          "open": "14:30",
+          "close": "15:20"
         },
         {
           "date": "2026-12-29",
-          "open": "17:00",
-          "close": "17:50"
+          "open": "15:30",
+          "close": "16:20"
         },
         {
           "date": "2026-12-30",
-          "open": "12:30",
+          "open": "12:00",
           "close": "13:20"
         },
         {
@@ -1828,16 +1887,6 @@
           "close": "16:50"
         },
         {
-          "date": "2027-01-01",
-          "open": "19:00",
-          "close": "19:50"
-        },
-        {
-          "date": "2027-01-01",
-          "open": "20:00",
-          "close": "20:50"
-        },
-        {
           "date": "2027-01-02",
           "open": "16:00",
           "close": "16:50"
@@ -1846,16 +1895,6 @@
           "date": "2027-01-02",
           "open": "17:00",
           "close": "17:50"
-        },
-        {
-          "date": "2027-01-02",
-          "open": "18:00",
-          "close": "18:50"
-        },
-        {
-          "date": "2027-01-02",
-          "open": "19:00",
-          "close": "19:50"
         },
         {
           "date": "2027-01-03",
@@ -1889,13 +1928,13 @@
         },
         {
           "date": "2027-01-05",
-          "open": "15:00",
-          "close": "15:50"
+          "open": "16:00",
+          "close": "16:50"
         },
         {
           "date": "2027-01-05",
-          "open": "16:00",
-          "close": "16:50"
+          "open": "17:00",
+          "close": "17:50"
         },
         {
           "date": "2027-01-07",
@@ -2193,16 +2232,6 @@
           "close": "17:50"
         },
         {
-          "date": "2027-02-06",
-          "open": "20:30",
-          "close": "21:20"
-        },
-        {
-          "date": "2027-02-06",
-          "open": "21:30",
-          "close": "22:20"
-        },
-        {
           "date": "2027-02-07",
           "open": "14:30",
           "close": "15:20"
@@ -2313,16 +2342,6 @@
           "close": "17:50"
         },
         {
-          "date": "2027-02-20",
-          "open": "20:00",
-          "close": "20:50"
-        },
-        {
-          "date": "2027-02-20",
-          "open": "21:00",
-          "close": "21:50"
-        },
-        {
           "date": "2027-02-21",
           "open": "14:30",
           "close": "15:20"
@@ -2373,16 +2392,6 @@
           "close": "12:50"
         },
         {
-          "date": "2027-02-26",
-          "open": "20:00",
-          "close": "20:50"
-        },
-        {
-          "date": "2027-02-26",
-          "open": "21:00",
-          "close": "21:50"
-        },
-        {
           "date": "2027-02-27",
           "open": "16:00",
           "close": "16:50"
@@ -2391,16 +2400,6 @@
           "date": "2027-02-27",
           "open": "17:00",
           "close": "17:50"
-        },
-        {
-          "date": "2027-02-27",
-          "open": "18:00",
-          "close": "18:50"
-        },
-        {
-          "date": "2027-02-27",
-          "open": "19:00",
-          "close": "19:50"
         },
         {
           "date": "2027-02-28",
@@ -2518,11 +2517,6 @@
           "close": "19:50"
         },
         {
-          "date": "2027-03-19",
-          "open": "20:00",
-          "close": "20:50"
-        },
-        {
           "date": "2027-03-20",
           "open": "16:00",
           "close": "16:50"
@@ -2546,46 +2540,8 @@
       "divergence": false
     },
     "schedule": {
-      "input_sha": "1411a5b743798f2c5ba283d22c9b1fe40a29605e94536ec6ec5750e1c848f8b2",
+      "input_sha": "cfee0db6908376aaf73075723f5b100ea995a6eeade511aa2605fa62fc0ca308",
       "gemini": [
-        {
-          "date": "2026-11-28",
-          "weekday": "Sat",
-          "events": [
-            {
-              "time": "12:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "13:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "14:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "15:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "16:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "17:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "18:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "19:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            }
-          ]
-        },
         {
           "date": "2026-11-29",
           "weekday": "Sun",
@@ -2820,11 +2776,11 @@
             },
             {
               "time": "08:00",
-              "name": "ABC 60 (Abs/Booty/Cardio)"
+              "name": "Pilates 60"
             },
             {
               "time": "08:00",
-              "name": "Pilates 60"
+              "name": "ABC 60 (Abs/Booty/Cardio)"
             },
             {
               "time": "08:15",
@@ -2896,11 +2852,11 @@
             },
             {
               "time": "17:45",
-              "name": "Line Dancing 60"
+              "name": "Sculpt 60"
             },
             {
               "time": "17:45",
-              "name": "Sculpt 60"
+              "name": "Line Dancing 60"
             },
             {
               "time": "17:45",
@@ -3153,6 +3109,148 @@
             {
               "time": "12:00",
               "name": "Core 30"
+            },
+            {
+              "time": "12:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "13:00",
+              "name": "Wrestling Club"
+            },
+            {
+              "time": "13:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "14:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "15:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "15:30",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "16:00",
+              "name": "Slow Flow Yoga 60"
+            },
+            {
+              "time": "16:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "16:15",
+              "name": "Rec Cycle 45"
+            },
+            {
+              "time": "16:30",
+              "name": "ABC 60 (Abs/Booty/Cardio)"
+            },
+            {
+              "time": "16:45",
+              "name": "Sculpt 60"
+            },
+            {
+              "time": "17:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "17:15",
+              "name": "Rhythm Ride 60"
+            },
+            {
+              "time": "17:15",
+              "name": "Barre 45"
+            },
+            {
+              "time": "17:45",
+              "name": "Zumba 60"
+            },
+            {
+              "time": "18:00",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "18:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "18:15",
+              "name": "Step 45"
+            },
+            {
+              "time": "18:30",
+              "name": "Rhythm Ride 45"
+            },
+            {
+              "time": "19:00",
+              "name": "Legs & Core 45"
+            },
+            {
+              "time": "19:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "19:15",
+              "name": "RSO Pulse Dance Company"
+            },
+            {
+              "time": "19:15",
+              "name": "Arms & Core 45"
+            },
+            {
+              "time": "20:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "20:30",
+              "name": "Ballroom Dance"
+            },
+            {
+              "time": "21:00",
+              "name": "RSO UMass Dance Company"
+            },
+            {
+              "time": "21:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "weekday": "Fri",
+          "events": [
+            {
+              "time": "06:00",
+              "name": "Faculty/Staff Pickleball"
+            },
+            {
+              "time": "07:30",
+              "name": "Athletics: XC/Track Practice"
+            },
+            {
+              "time": "08:00",
+              "name": "Vinyasa Yoga 60"
+            },
+            {
+              "time": "08:15",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "09:30",
+              "name": "Sculpt 60"
+            },
+            {
+              "time": "09:30",
+              "name": "Rec Cycle 45"
+            },
+            {
+              "time": "10:00",
+              "name": "Slow Flow Yoga 60"
             },
             {
               "time": "12:00",
