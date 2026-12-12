@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T21:14:25-05:00",
+  "last_updated": "2026-12-11T21:02:56-05:00",
   "timezone": "America/New_York",
   "facilities": [
     {
@@ -49,7 +49,7 @@
         "Saturday & Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-10T21:14:25-05:00"
+      "last_scraped": "2026-12-11T21:02:56-05:00"
     },
     {
       "id": "curry-hicks-pool",
@@ -131,7 +131,7 @@
         "Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-10T21:14:25-05:00"
+      "last_scraped": "2026-12-11T21:02:56-05:00"
     },
     {
       "id": "rockwell-climbing",
@@ -188,7 +188,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-10T21:14:25-05:00"
+      "last_scraped": "2026-12-11T21:02:56-05:00"
     },
     {
       "id": "recreation-center",
@@ -245,7 +245,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-10T21:14:25-05:00"
+      "last_scraped": "2026-12-11T21:02:56-05:00"
     },
     {
       "id": "mullins-tennis",
@@ -269,7 +269,7 @@
         "CLOSED until further notice."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-10T21:14:25-05:00"
+      "last_scraped": "2026-12-11T21:02:56-05:00"
     },
     {
       "id": "mullins-ice",
@@ -293,7 +293,7 @@
         "Schedule changes weekly \u2014 see source link for the latest week."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-10T21:14:25-05:00",
+      "last_scraped": "2026-12-11T21:02:56-05:00",
       "events": [
         {
           "date": "2026-12-11",
@@ -337,7 +337,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-10T21:14:25-05:00",
+      "last_scraped": "2026-12-11T21:02:56-05:00",
       "water_quality": {
         "status": "unknown",
         "headline": "Swimming is not recommended at Puffer's Pond due to high levels of E.",
@@ -478,13 +478,6 @@
       "url": "https://recwell.umass.edu/Program/GetProgramDetails?courseId=e268df5f-4e5a-4145-a395-67d8fb7a7e5d"
     },
     {
-      "id": "fitness-pop-up-fitness-class-payment",
-      "name": "Pop-Up Fitness Class Payment",
-      "category": "fitness",
-      "signup_required": true,
-      "url": "https://recwell.umass.edu/Program/GetProgramDetails?courseId=81a21b73-fbb2-41e2-8054-9a10418ee125"
-    },
-    {
       "id": "fitness-power-yoga-60",
       "name": "Power Yoga 60",
       "category": "fitness",
@@ -585,126 +578,12 @@
   ],
   "schedule": [
     {
-      "date": "2026-12-10",
-      "weekday": "Thu",
-      "events": [
-        {
-          "time": "20:30",
-          "name": "Ballroom Dance"
-        },
-        {
-          "time": "21:00",
-          "name": "RSO UMass Dance Company"
-        },
-        {
-          "time": "21:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        }
-      ]
-    },
-    {
       "date": "2026-12-11",
       "weekday": "Fri",
       "events": [
         {
-          "time": "06:00",
-          "name": "Faculty/Staff Pickleball"
-        },
-        {
-          "time": "08:00",
-          "name": "Vinyasa Yoga 60"
-        },
-        {
-          "time": "08:15",
-          "name": "Pilates 60"
-        },
-        {
-          "time": "09:30",
-          "name": "Sculpt 60"
-        },
-        {
-          "time": "09:30",
-          "name": "Rec Cycle 45"
-        },
-        {
-          "time": "10:00",
-          "name": "Slow Flow Yoga 60"
-        },
-        {
-          "time": "12:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "13:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "14:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "14:45",
-          "name": "Rhythm Ride 60"
-        },
-        {
-          "time": "14:45",
-          "name": "Sculpt 60"
-        },
-        {
-          "time": "15:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "16:00",
-          "name": "Tennis Practice"
-        },
-        {
-          "time": "16:00",
-          "name": "Friday Fun: Athletic"
-        },
-        {
-          "time": "16:00",
-          "name": "Friday Fun: Mind Body"
-        },
-        {
-          "time": "16:00",
-          "name": "Friday Fun: Cycle"
-        },
-        {
-          "time": "16:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "17:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "17:15",
-          "name": "RSO Vietnamese Dance Movement (VDM)"
-        },
-        {
-          "time": "17:15",
-          "name": "RSO K-pop Dance Club"
-        },
-        {
-          "time": "18:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
           "time": "19:00",
           "name": "Fencing Club"
-        },
-        {
-          "time": "19:00",
-          "name": "RSO UMass ALTITUDE"
-        },
-        {
-          "time": "19:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "20:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
         },
         {
           "time": "21:00",
@@ -1156,15 +1035,15 @@
         },
         {
           "time": "16:30",
-          "name": "ABC 60 (Abs/Booty/Cardio)"
-        },
-        {
-          "time": "16:30",
           "name": "Power Yoga 60"
         },
         {
           "time": "16:30",
           "name": "Pilates 60"
+        },
+        {
+          "time": "16:30",
+          "name": "ABC 60 (Abs/Booty/Cardio)"
         },
         {
           "time": "17:00",
@@ -1233,6 +1112,152 @@
         {
           "time": "21:15",
           "name": "RSO UMass Dance Company"
+        },
+        {
+          "time": "21:45",
+          "name": "RSO Stage Crew Dance Team"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Wed",
+      "events": [
+        {
+          "time": "07:00",
+          "name": "Club Sports Men's & Women's Volleyball Practice"
+        },
+        {
+          "time": "07:00",
+          "name": "Rhythm Ride 60"
+        },
+        {
+          "time": "07:30",
+          "name": "Sculpt 60"
+        },
+        {
+          "time": "08:00",
+          "name": "Power Yoga 60"
+        },
+        {
+          "time": "08:15",
+          "name": "Rhythm Ride 45"
+        },
+        {
+          "time": "08:45",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "09:15",
+          "name": "Audio Install"
+        },
+        {
+          "time": "10:00",
+          "name": "Audio Install"
+        },
+        {
+          "time": "12:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "13:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "13:30",
+          "name": "RSO UMass Jiu-Jitsu Club"
+        },
+        {
+          "time": "13:30",
+          "name": "Club Triathlon"
+        },
+        {
+          "time": "14:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "15:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "16:00",
+          "name": "Tennis Practice"
+        },
+        {
+          "time": "16:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "16:15",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "16:15",
+          "name": "Barre 45"
+        },
+        {
+          "time": "16:15",
+          "name": "Legs & Core 45"
+        },
+        {
+          "time": "17:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "17:15",
+          "name": "Power Yoga 60"
+        },
+        {
+          "time": "17:15",
+          "name": "Rhythm Ride 60"
+        },
+        {
+          "time": "17:15",
+          "name": "Zumba 60"
+        },
+        {
+          "time": "17:30",
+          "name": "Arms & Core 45"
+        },
+        {
+          "time": "18:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "18:30",
+          "name": "Vinyasa Yoga 60"
+        },
+        {
+          "time": "18:30",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "18:30",
+          "name": "Rhythm Ride 60"
+        },
+        {
+          "time": "18:30",
+          "name": "Strength 60"
+        },
+        {
+          "time": "19:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "20:00",
+          "name": "Wrestling Club"
+        },
+        {
+          "time": "20:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "21:00",
+          "name": "RSO Pulse Dance Company"
+        },
+        {
+          "time": "21:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
         }
       ]
     }
@@ -1460,13 +1485,8 @@
       "divergence": false
     },
     "mullins-ice": {
-      "input_sha": "8d68ff6763bd50c202d5292d8a7a0f0beb5e2c7e3ba4320fda315ce90e6c3c52",
+      "input_sha": "36dba04bd7da7e3617b2cfe8d7b91f5ce7d1a26262aba6e8aa4bc46e3d3741dd",
       "gemini": [
-        {
-          "date": "2026-12-03",
-          "open": "11:30",
-          "close": "12:50"
-        },
         {
           "date": "2026-12-04",
           "open": "11:30",
@@ -2766,129 +2786,15 @@
       "divergence": false
     },
     "schedule": {
-      "input_sha": "245bfea826ef6b3f37e2e25db5485d1e8cc79b99d8f1ecc78ccecd9676dd82cc",
+      "input_sha": "abcb58f6a03eb6a631f7d956e2ccecba267cdcca56ca96d74f829dd051066181",
       "gemini": [
-        {
-          "date": "2026-12-10",
-          "weekday": "Thu",
-          "events": [
-            {
-              "time": "20:30",
-              "name": "Ballroom Dance"
-            },
-            {
-              "time": "21:00",
-              "name": "RSO UMass Dance Company"
-            },
-            {
-              "time": "21:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            }
-          ]
-        },
         {
           "date": "2026-12-11",
           "weekday": "Fri",
           "events": [
             {
-              "time": "06:00",
-              "name": "Faculty/Staff Pickleball"
-            },
-            {
-              "time": "08:00",
-              "name": "Vinyasa Yoga 60"
-            },
-            {
-              "time": "08:15",
-              "name": "Pilates 60"
-            },
-            {
-              "time": "09:30",
-              "name": "Sculpt 60"
-            },
-            {
-              "time": "09:30",
-              "name": "Rec Cycle 45"
-            },
-            {
-              "time": "10:00",
-              "name": "Slow Flow Yoga 60"
-            },
-            {
-              "time": "12:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "13:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "14:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "14:45",
-              "name": "Rhythm Ride 60"
-            },
-            {
-              "time": "14:45",
-              "name": "Sculpt 60"
-            },
-            {
-              "time": "15:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "16:00",
-              "name": "Tennis Practice"
-            },
-            {
-              "time": "16:00",
-              "name": "Friday Fun: Athletic"
-            },
-            {
-              "time": "16:00",
-              "name": "Friday Fun: Mind Body"
-            },
-            {
-              "time": "16:00",
-              "name": "Friday Fun: Cycle"
-            },
-            {
-              "time": "16:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "17:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "17:15",
-              "name": "RSO Vietnamese Dance Movement (VDM)"
-            },
-            {
-              "time": "17:15",
-              "name": "RSO K-pop Dance Club"
-            },
-            {
-              "time": "18:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
               "time": "19:00",
               "name": "Fencing Club"
-            },
-            {
-              "time": "19:00",
-              "name": "RSO UMass ALTITUDE"
-            },
-            {
-              "time": "19:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "20:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
             },
             {
               "time": "21:00",
@@ -3340,15 +3246,15 @@
             },
             {
               "time": "16:30",
-              "name": "ABC 60 (Abs/Booty/Cardio)"
-            },
-            {
-              "time": "16:30",
               "name": "Power Yoga 60"
             },
             {
               "time": "16:30",
               "name": "Pilates 60"
+            },
+            {
+              "time": "16:30",
+              "name": "ABC 60 (Abs/Booty/Cardio)"
             },
             {
               "time": "17:00",
@@ -3417,6 +3323,152 @@
             {
               "time": "21:15",
               "name": "RSO UMass Dance Company"
+            },
+            {
+              "time": "21:45",
+              "name": "RSO Stage Crew Dance Team"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "weekday": "Wed",
+          "events": [
+            {
+              "time": "07:00",
+              "name": "Club Sports Men's & Women's Volleyball Practice"
+            },
+            {
+              "time": "07:00",
+              "name": "Rhythm Ride 60"
+            },
+            {
+              "time": "07:30",
+              "name": "Sculpt 60"
+            },
+            {
+              "time": "08:00",
+              "name": "Power Yoga 60"
+            },
+            {
+              "time": "08:15",
+              "name": "Rhythm Ride 45"
+            },
+            {
+              "time": "08:45",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "09:15",
+              "name": "Audio Install"
+            },
+            {
+              "time": "10:00",
+              "name": "Audio Install"
+            },
+            {
+              "time": "12:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "13:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "13:30",
+              "name": "RSO UMass Jiu-Jitsu Club"
+            },
+            {
+              "time": "13:30",
+              "name": "Club Triathlon"
+            },
+            {
+              "time": "14:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "15:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "16:00",
+              "name": "Tennis Practice"
+            },
+            {
+              "time": "16:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "16:15",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "16:15",
+              "name": "Barre 45"
+            },
+            {
+              "time": "16:15",
+              "name": "Legs & Core 45"
+            },
+            {
+              "time": "17:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "17:15",
+              "name": "Power Yoga 60"
+            },
+            {
+              "time": "17:15",
+              "name": "Rhythm Ride 60"
+            },
+            {
+              "time": "17:15",
+              "name": "Zumba 60"
+            },
+            {
+              "time": "17:30",
+              "name": "Arms & Core 45"
+            },
+            {
+              "time": "18:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "18:30",
+              "name": "Vinyasa Yoga 60"
+            },
+            {
+              "time": "18:30",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "18:30",
+              "name": "Rhythm Ride 60"
+            },
+            {
+              "time": "18:30",
+              "name": "Strength 60"
+            },
+            {
+              "time": "19:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "20:00",
+              "name": "Wrestling Club"
+            },
+            {
+              "time": "20:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "21:00",
+              "name": "RSO Pulse Dance Company"
+            },
+            {
+              "time": "21:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
             }
           ]
         }
