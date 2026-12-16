@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T23:01:44-05:00",
+  "last_updated": "2026-12-16T14:14:38-05:00",
   "timezone": "America/New_York",
   "facilities": [
     {
@@ -49,7 +49,7 @@
         "Saturday & Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-15T23:01:44-05:00"
+      "last_scraped": "2026-12-16T14:14:38-05:00"
     },
     {
       "id": "curry-hicks-pool",
@@ -131,7 +131,7 @@
         "Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-15T23:01:44-05:00"
+      "last_scraped": "2026-12-16T14:14:38-05:00"
     },
     {
       "id": "rockwell-climbing",
@@ -188,7 +188,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-15T23:01:44-05:00"
+      "last_scraped": "2026-12-16T14:14:38-05:00"
     },
     {
       "id": "recreation-center",
@@ -245,7 +245,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-15T23:01:44-05:00"
+      "last_scraped": "2026-12-16T14:14:38-05:00"
     },
     {
       "id": "mullins-tennis",
@@ -269,7 +269,7 @@
         "CLOSED until further notice."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-15T23:01:44-05:00"
+      "last_scraped": "2026-12-16T14:14:38-05:00"
     },
     {
       "id": "mullins-ice",
@@ -293,7 +293,7 @@
         "Schedule changes weekly \u2014 see source link for the latest week."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-15T23:01:44-05:00",
+      "last_scraped": "2026-12-16T14:14:38-05:00",
       "events": [
         {
           "date": "2026-12-16",
@@ -367,7 +367,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-15T23:01:44-05:00",
+      "last_scraped": "2026-12-16T14:14:38-05:00",
       "water_quality": {
         "status": "unknown",
         "headline": "Swimming is not recommended at Puffer's Pond due to high levels of E.",
@@ -485,6 +485,13 @@
       "category": "fitness",
       "signup_required": true,
       "url": "https://recwell.umass.edu/Program/GetProgramDetails?courseId=f57cbb43-161c-4907-a291-1c8fe70d9472"
+    },
+    {
+      "id": "fitness-group-fitness-instructor-course",
+      "name": "Group Fitness Instructor Course",
+      "category": "fitness",
+      "signup_required": true,
+      "url": "https://recwell.umass.edu/Program/GetProgramDetails?courseId=401ed95d-aa6f-4911-9b38-5e699004ae9d"
     },
     {
       "id": "fitness-legs-core-45",
@@ -612,44 +619,12 @@
       "weekday": "Wed",
       "events": [
         {
-          "time": "07:00",
-          "name": "Club Sports Women's Volleyball Practice"
-        },
-        {
-          "time": "07:00",
-          "name": "Rhythm Ride 60"
-        },
-        {
-          "time": "07:30",
-          "name": "Sculpt 60"
-        },
-        {
-          "time": "08:00",
-          "name": "Power Yoga 60"
-        },
-        {
-          "time": "08:15",
-          "name": "Rhythm Ride 45"
-        },
-        {
-          "time": "08:45",
-          "name": "Pilates 60"
-        },
-        {
           "time": "09:15",
           "name": "Audio Install"
         },
         {
           "time": "10:00",
           "name": "Audio Install"
-        },
-        {
-          "time": "12:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
-        },
-        {
-          "time": "13:00",
-          "name": "15 minute Climbing Orientation Offered Every Hour"
         },
         {
           "time": "13:30",
@@ -697,11 +672,11 @@
         },
         {
           "time": "17:15",
-          "name": "Rhythm Ride 60"
+          "name": "Zumba 60"
         },
         {
           "time": "17:15",
-          "name": "Zumba 60"
+          "name": "Rhythm Ride 60"
         },
         {
           "time": "17:30",
@@ -717,11 +692,11 @@
         },
         {
           "time": "18:30",
-          "name": "Pilates 60"
+          "name": "Rhythm Ride 60"
         },
         {
           "time": "18:30",
-          "name": "Rhythm Ride 60"
+          "name": "Pilates 60"
         },
         {
           "time": "18:30",
@@ -925,11 +900,11 @@
         },
         {
           "time": "14:45",
-          "name": "Sculpt 60"
+          "name": "Rhythm Ride 60"
         },
         {
           "time": "14:45",
-          "name": "Rhythm Ride 60"
+          "name": "Sculpt 60"
         },
         {
           "time": "15:00",
@@ -1137,6 +1112,48 @@
         },
         {
           "time": "19:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "Mon",
+      "events": [
+        {
+          "time": "07:30",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "07:30",
+          "name": "Power Yoga 60"
+        },
+        {
+          "time": "08:15",
+          "name": "Rhythm Ride 60"
+        },
+        {
+          "time": "09:00",
+          "name": "Sculpt 45"
+        },
+        {
+          "time": "12:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "12:15",
+          "name": "Pilates 60"
+        },
+        {
+          "time": "13:00",
+          "name": "Yin Yoga 60"
+        },
+        {
+          "time": "13:00",
+          "name": "15 minute Climbing Orientation Offered Every Hour"
+        },
+        {
+          "time": "14:00",
           "name": "15 minute Climbing Orientation Offered Every Hour"
         }
       ]
@@ -1365,13 +1382,8 @@
       "divergence": false
     },
     "mullins-ice": {
-      "input_sha": "d12e9455aea47519cdcb60315f328978766ba20f2e85804802db73ac76445773",
+      "input_sha": "42158d3af66777018a25d823f9856144d15e9fe24d36672f343feee20a34c449",
       "gemini": [
-        {
-          "date": "2026-12-08",
-          "open": "11:10",
-          "close": "12:30"
-        },
         {
           "date": "2026-12-11",
           "open": "12:30",
@@ -2621,36 +2633,12 @@
       "divergence": false
     },
     "schedule": {
-      "input_sha": "48282d53869f068b1e5e9a798feaa98ee75b3a0538402a6b15daae86ba1a21b7",
+      "input_sha": "705298f89679d542fa21cb141b2fd0f6bf6a85685b5cd96449e4b6738f7339e5",
       "gemini": [
         {
           "date": "2026-12-16",
           "weekday": "Wed",
           "events": [
-            {
-              "time": "07:00",
-              "name": "Club Sports Women's Volleyball Practice"
-            },
-            {
-              "time": "07:00",
-              "name": "Rhythm Ride 60"
-            },
-            {
-              "time": "07:30",
-              "name": "Sculpt 60"
-            },
-            {
-              "time": "08:00",
-              "name": "Power Yoga 60"
-            },
-            {
-              "time": "08:15",
-              "name": "Rhythm Ride 45"
-            },
-            {
-              "time": "08:45",
-              "name": "Pilates 60"
-            },
             {
               "time": "09:15",
               "name": "Audio Install"
@@ -2658,14 +2646,6 @@
             {
               "time": "10:00",
               "name": "Audio Install"
-            },
-            {
-              "time": "12:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
-            },
-            {
-              "time": "13:00",
-              "name": "15 minute Climbing Orientation Offered Every Hour"
             },
             {
               "time": "13:30",
@@ -2713,11 +2693,11 @@
             },
             {
               "time": "17:15",
-              "name": "Rhythm Ride 60"
+              "name": "Zumba 60"
             },
             {
               "time": "17:15",
-              "name": "Zumba 60"
+              "name": "Rhythm Ride 60"
             },
             {
               "time": "17:30",
@@ -2733,11 +2713,11 @@
             },
             {
               "time": "18:30",
-              "name": "Pilates 60"
+              "name": "Rhythm Ride 60"
             },
             {
               "time": "18:30",
-              "name": "Rhythm Ride 60"
+              "name": "Pilates 60"
             },
             {
               "time": "18:30",
@@ -2941,11 +2921,11 @@
             },
             {
               "time": "14:45",
-              "name": "Sculpt 60"
+              "name": "Rhythm Ride 60"
             },
             {
               "time": "14:45",
-              "name": "Rhythm Ride 60"
+              "name": "Sculpt 60"
             },
             {
               "time": "15:00",
@@ -3153,6 +3133,48 @@
             },
             {
               "time": "19:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "weekday": "Mon",
+          "events": [
+            {
+              "time": "07:30",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "07:30",
+              "name": "Power Yoga 60"
+            },
+            {
+              "time": "08:15",
+              "name": "Rhythm Ride 60"
+            },
+            {
+              "time": "09:00",
+              "name": "Sculpt 45"
+            },
+            {
+              "time": "12:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "12:15",
+              "name": "Pilates 60"
+            },
+            {
+              "time": "13:00",
+              "name": "Yin Yoga 60"
+            },
+            {
+              "time": "13:00",
+              "name": "15 minute Climbing Orientation Offered Every Hour"
+            },
+            {
+              "time": "14:00",
               "name": "15 minute Climbing Orientation Offered Every Hour"
             }
           ]
