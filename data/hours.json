@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:56:23-05:00",
+  "last_updated": "2027-01-01T12:02:19-05:00",
   "timezone": "America/New_York",
   "facilities": [
     {
@@ -49,7 +49,7 @@
         "Saturday & Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-31T11:56:23-05:00"
+      "last_scraped": "2027-01-01T12:02:19-05:00"
     },
     {
       "id": "curry-hicks-pool",
@@ -131,7 +131,7 @@
         "Sunday: CLOSED"
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-31T11:56:23-05:00"
+      "last_scraped": "2027-01-01T12:02:19-05:00"
     },
     {
       "id": "rockwell-climbing",
@@ -188,7 +188,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-31T11:56:23-05:00"
+      "last_scraped": "2027-01-01T12:02:19-05:00"
     },
     {
       "id": "recreation-center",
@@ -245,7 +245,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-31T11:56:23-05:00"
+      "last_scraped": "2027-01-01T12:02:19-05:00"
     },
     {
       "id": "mullins-tennis",
@@ -269,7 +269,7 @@
         "CLOSED until further notice."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-31T11:56:23-05:00"
+      "last_scraped": "2027-01-01T12:02:19-05:00"
     },
     {
       "id": "mullins-ice",
@@ -293,13 +293,8 @@
         "Schedule changes weekly \u2014 see source link for the latest week."
       ],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-31T11:56:23-05:00",
+      "last_scraped": "2027-01-01T12:02:19-05:00",
       "events": [
-        {
-          "date": "2026-12-31",
-          "open": "15:00",
-          "close": "18:50"
-        },
         {
           "date": "2027-01-01",
           "open": "11:30",
@@ -347,7 +342,7 @@
       },
       "notes": [],
       "scrape_status": "ok",
-      "last_scraped": "2026-12-31T11:56:23-05:00",
+      "last_scraped": "2027-01-01T12:02:19-05:00",
       "water_quality": {
         "status": "unknown",
         "headline": "Swimming is not recommended at Puffer's Pond due to high levels of E.",
@@ -640,6 +635,20 @@
         {
           "time": "08:00",
           "name": "Pilates 60"
+        },
+        {
+          "time": "15:00",
+          "name": "Club Sports Alpine Ski Practice"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "Wed",
+      "events": [
+        {
+          "time": "07:15",
+          "name": "Rec Cycle 45"
         }
       ]
     }
@@ -867,7 +876,7 @@
       "divergence": false
     },
     "mullins-ice": {
-      "input_sha": "f5127153885b4436777e5980c7e38a6722682864dd5e533f7a515f4115593c41",
+      "input_sha": "1f08ce3d121598e9c02a4861b382256a07eeb9c0d9aa18537bf0383432fe3728",
       "gemini": [
         {
           "date": "2026-12-26",
@@ -1988,7 +1997,7 @@
       "divergence": false
     },
     "schedule": {
-      "input_sha": "e6d907e3f8c5e3d177384365fec9af894d7714758dc6efd0f8a9857e5b87dfb1",
+      "input_sha": "99c07a7a957d65ac621e6ff0cf436f42ae6796e387c1cab8de4078b46e1259f7",
       "gemini": [
         {
           "date": "2027-01-04",
@@ -2015,6 +2024,20 @@
             {
               "time": "08:00",
               "name": "Pilates 60"
+            },
+            {
+              "time": "15:00",
+              "name": "Club Sports Alpine Ski Practice"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "weekday": "Wed",
+          "events": [
+            {
+              "time": "07:15",
+              "name": "Rec Cycle 45"
             }
           ]
         }
